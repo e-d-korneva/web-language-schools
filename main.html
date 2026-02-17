@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>LingoLove</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<header>
+	<div class="header_menu">
+		<ul class="header_menu_ul">
+			<li class="header_menu_ul_li"><a href="main.html">Главное</a></li>
+			<li class="header_menu_ul_li"><a href="about.html">О компании</a></li>
+			<li class="header_menu_ul_li"><a href="services.html">Услуги</a></li>
+			<li class="header_menu_ul_li"><a href="news.html">Новости</a></li>
+			<li class="header_menu_ul_li"><a href="reviews.html">Отзывы</a></li>
+			<li class="header_menu_ul_li"><a href="contacts.html">Контакты</a></li>
+		</ul>
+	</div>
+	<div class="header_burger">
+	    <label class="header_burger_label" for="burger-checkbox"></label>
+	    <input class="header_burger_input" type="checkbox" id="burger-checkbox">
+	    <ul class="header_burger_ul">
+	        <li class="header_burger_ul_li"><a href="main.html">Главное</a></li>
+			<li class="header_burger_ul_li"><a href="about.html">О компании</a></li>
+			<li class="header_burger_ul_li"><a href="services.html">Услуги</a></li>
+			<li class="header_burger_ul_li"><a href="news.html">Новости</a></li>
+			<li class="header_burger_ul_li"><a href="reviews.html">Отзывы</a></li>
+			<li class="header_burger_ul_li"><a href="contacts.html">Контакты</a></li>
+	    </ul>
+	</div>
+</header>
+
+
+<main>
+	<div class="main_about">
+		<div class="main_about_left">
+			<h2 class="main_about_left_title">О компании</h2>
+			<img src="img/main_about.jpg" width="135vw">
+		</div>
+		<div class="main_about_right">
+			<p>Наша школа - Место, где ломают барьеры, а не зубрят правила. Где ошибки — это шаг вперёд, а урок — это диалог двух культур. Мы учим не просто говорить, а слышать и понимать друг друга.</p>
+			<form class="main_about_form" action="about.html">
+				<button>Подробнее →</button>
+			</form>
+		</div>
+	</div>
+
+	<div class="main_services">
+		<h2 class="main_services_title">Услуги</h2>
+		<div class="main_services_course">
+			<div class="main_services_course_smallbox">
+				<h3 class="main_services_course_smallbox_text">Тайский</h3>
+				<img src="img/main_thai.jpg" width="135vw">
+			</div>
+			<div class="main_services_course_smallbox">
+				<h3 class="main_services_course_smallbox_text">Немецкий</h3>
+				<img src="img/main_german.jpg" width="135vw">
+			</div>
+			<div class="main_services_course_smallbox">
+				<h3 class="main_services_course_smallbox_text">Китайский</h3>
+				<img src="img/main_chinise.jpg" width="135vw">
+			</div>
+			<div class="main_services_course_smallbox">
+				<h3 class="main_services_course_smallbox_text">Английский</h3>
+				<img src="img/main_english.jpg" width="135vw">
+			</div>
+		</div>
+		<form class="main_services_form" action="services.html">
+			<button>Больше курсов →</button>
+		</form>
+		<div class="main_services_registration">
+			<p>Уже знаете что хотите?<br><br>Тогда можете сразу записаться на консультацию</p>
+			<form class="main_services_registration_form">
+				<label class="main_services_registration_form_label" for="Name"></label>
+                <input class="main_services_registration_form_input" type="text" id="Name" name="Name" placeholder="Фамилия Имя" >
+                <label class="main_services_registration_form_label" for="phone"></label>
+                <input class="main_services_registration_form_input" type="tel" id="phone" name="phone" placeholder="Телефон">
+                <label class="main_services_registration_form_label" for="language"></label>
+                <select class="main_services_registration_form_select" id="language" name="language">
+                    <option value="">Выберите язык</option>
+                    <option value="english">Английский</option>
+                    <option value="Arabian">Арабский</option>
+                    <option value="Burmese">Бирманский</option>
+                    <option value="Vietnamese">Вьетнамский</option>
+                    <option value="Greek">Греческий</option>
+                    <option value="Danish">Датский</option>
+                    <option value="Hebrew">Иврит</option>
+                    <option value="Indonesian">Индонезийский</option>
+                    <option value="Spanish">Испанский</option>
+                    <option value="Icelandic">Исландский</option>
+                    <option value="Italian">Итальянский</option>
+                    <option value="Chinese">Китайский</option>
+                    <option value="Komi">Коми</option>
+                    <option value="Korean">Корейский</option>
+                    <option value="Khmer">Кхмерский</option>
+                    <option value="German">Немецкий</option>
+                    <option value="Norwegian">Норвежский</option>
+                    <option value="Portuguese">Португальский</option>
+                    <option value="Romanian">Румынский</option>
+                    <option value="Swahili">Суахили</option>
+                    <option value="Thai">Тайский</option>
+                    <option value="Tibetan">Тибетский</option>
+                    <option value="Turkish">Турецкий</option>
+                    <option value="Finnish">Финский</option>
+                    <option value="French">Французский</option>
+                    <option value="Hindi">Хинди</option>
+                    <option value="Swedish">Шведский</option>
+                    <option value="Scottish">Шотландский</option>
+                    <option value="Estonian">Эстонский</option>
+                    <option value="japanese">Японский</option>
+                </select>
+
+                <label class="main_services_registration_form_label" for="level"></label>
+                <select class="main_services_registration_form_select" id="level" name="level">
+                    <option value="">Выберите уровень</option>
+                    <option value="beginner">Начальный</option>
+                    <option value="elementary">Элементарный</option>
+                    <option value="intermediate">Средний</option>
+                    <option value="upper-intermediate">Выше среднего</option>
+                    <option value="advanced">Продвинутый</option>
+                    <option value="proficiency">Профессиональный</option>
+                </select>
+
+                <label class="main_services_registration_form_label" for="format"></label>
+                <select class="main_services_registration_form_select" id="format" name="format">
+                    <option value="">Выберите формат</option>
+                    <option value="online">Онлайн</option>
+                    <option value="offline">Офлайн</option>
+                </select>
+
+                <label class="main_services_registration_form_label" for="duration"></label>
+                <select class="main_services_registration_form_select" id="duration" name="duration" required>
+                    <option value="">Выберите длительность</option>
+                    <option value="6month">6-8 месяц</option>
+                    <option value="8months">3-4 месяца</option>
+                    <option value="2months">2 месяцев</option>
+                </select>
+
+                <label class="main_services_registration_form_label" for="reason"></label>
+                <select class="main_services_registration_form_select" id="reason" name="reason">
+                    <option value="">Выберите причину</option>
+                    <option value="work">Для работы</option>
+                    <option value="travel">Для путешествий</option>
+                    <option value="study">Для учебы</option>
+                    <option value="immigration">Для иммиграции</option>
+                    <option value="hobby">Для себя/хобби</option>
+                    <option value="exam">Подготовка к экзамену</option>
+                    <option value="other">Другое</option>
+                </select>
+				<button>Записаться</button>
+			</form>
+		</div>
+	</div>
+
+	<div class="main_news">
+		<h2 class="main_news_title">Новости</h2>
+		<div class="main_news_desktop">
+			<div class="main_news_desktop_smallbox">
+				<h3 class="main_news_desktop_smallbox_text">Акции</h3>
+				<img src="img/news_the_second_language.jpg" width="135vw">
+				<p>"Пакет "Полиглот": скидка 20% на изучение второго языка"</p>
+			</div>
+			<div class="main_news_desktop_smallbox">
+				<h3 class="main_news_desktop_smallbox_text">Скидки</h3>
+				<img src="img/news_seasonal_sale.jpg" width="135vw">
+				<p>"Сезонная распродажа: скидки до 30% на все курсы!"</p>
+			</div>
+			<div class="main_news_desktop_smallbox">
+				<h3 class="main_news_desktop_smallbox_text">Новости</h3>
+				<img src="img/news_for_new_students.jpg" width="135vw">
+				<p>"Промокод WELCOME10: скидка 10% на первый месяц для новых студентов"</p>
+			</div>
+		</div>
+
+		<div class="main_news_mobile">
+			<div class="main_news_mobile_smallbox">
+				<div class="main_news_mobile_smallbox_text">
+					<h3>Акции</h3>
+					<p>"Пакет "Полиглот": скидка 20% на изучение второго языка"</p>
+				</div>
+				<img src="img/news_the_second_language.jpg" width="135vw">
+			</div>
+			<div class="main_news_mobile_smallbox">
+				<img src="img/news_seasonal_sale.jpg" width="135vw">
+				<div class="main_news_mobile_smallbox_text">
+					<h3>Скидки</h3>
+					<p>"Сезонная распродажа: скидки до 30% на все курсы!"</p>
+				</div>
+			</div>
+			<div class="main_news_mobile_smallbox">
+				<div class="main_news_mobile_smallbox_text">
+					<h3>Новости</h3>
+					<p>"Промокод WELCOME10: скидка 10% на первый месяц для новых студентов"</p>
+				</div>
+				<img src="img/news_for_new_students.jpg" width="135vw">
+			</div>
+		</div>
+
+
+
+
+
+
+
+
+
+
+		<form class="main_news_form" action="news.html">
+   			<button class="">Больше новостей →</button>
+  		</form>
+	</div>
+
+
+
+
+	<div class="main_reviews">
+		<h2 class="main_reviews_title">Отзывы</h2>
+		<div class="main_reviews_smallbox">
+			<p class="main_reviews_smallbox_heading">Ученики</p>
+			<p class="main_reviews_smallbox_text">София, 12 лет:<br><br>"Мне очень нравятся уроки английского! Мы не сидим постоянно за партами, а играем в игры, поём песни и даже ставим сценки. Наша учительница Анна всегда весёлая и придумывает что-то новое. Я начала смотреть мультики на английском и даже немного понимаю! И домашку задают не скучную."</p>
+		</div>
+		<div class="main_reviews_smallbox">
+			<p class="main_reviews_smallbox_heading">Родители</p>
+			<p class="main_reviews_smallbox_text">Сергей, отец подростка:<br><br>"Мы с женой долго искали курсы, где сына действительно научат говорить, а не просто готовить к экзаменам. Здесь это получилось! Сын начал активно использовать язык в поездках, переписывается с иностранными сверстниками в онлайн-играх. Цены адекватные. Удобное расположение и современный ремонт."</p>
+		</div>
+		<div class="main_reviews_smallbox">
+			<p class="main_reviews_smallbox_heading">Преподаватели</p>
+			<p class="main_reviews_smallbox_text">Антон, преподаватель китайского:<br><br>"Школа предоставляет полную свободу в выборе дополнительных материалов и методик, при этом обеспечивая основной структурой курса. Это идеальный баланс между творчеством и системностью. Очень радует, что администрация всегда прислушивается к нашему мнению и готова внедрять новые идеи. Коллектив сильный и дружный, студенты приходят с четкими целями."</p>
+		</div>
+		<form class="main_reviews_form" action="reviews.html">
+   			<button class="">Больше отзывов →</button>
+  		</form>
+	</div>
+	<div class="main_contact">
+		<h2 class="main_contact_title">Контакты</h2>
+		<ul class="main_contact_ul">
+			<li class="main_contact_ul_li"><a href="tel:+79253077998">8 (925) 307-79-98</a></li>
+			<li class="main_contact_ul_li"><a href="mailto:languageshool@lingolove.ru">languageshool@lingolove.ru</a></li>
+		</ul>
+		<form class="main_contact_form" action="reviews.html">
+   			<button class="">Больше информации →</button>
+  		</form>
+	</div>
+</main>
+
+
+<footer>
+	<div class="footer_overlay">
+		<div class="footer_overlay_left">
+			<ul class="footer_overlay_left_ul">
+				<li class="footer_overlay_left_ul_li"><a href="main.html">Главное</a></li>
+				<li class="footer_overlay_left_ul_li"><a href="about.html">О компании</a></li>
+				<li class="footer_overlay_left_ul_li"><a href="services.html">Услуги</a></li>
+				<li class="footer_overlay_left_ul_li"><a href="news.html">Новости</a></li>
+				<li class="footer_overlay_left_ul_li"><a href="reviews.html">Отзывы</a></li>
+				<li class="footer_overlay_left_ul_li"><a href="contacts.html">Контакты</a></li>
+			</ul>
+		</div>
+		<div class="footer_overlay_center">
+			<ul class="footer_overlay_center_ul">
+				<li class="footer_overlay_center_ul_li"><a href="tel:+79253077998">8 (925) 307-79-98</a></li>
+				<li class="footer_overlay_center_ul_li"><a href="mailto:languageshool@lingolove.ru">languageshool@lingolove.ru</a></li>
+			</ul>
+		</div>
+		<div class="footer_overlay_right">
+			<ul class="footer_overlay_right_ul">
+				<li class="footer_overlay_right_ul_li"><a href="https://t.me/lingolove"><img src="img/tg.png" width="40vw"></a></li>
+				<li class="footer_overlay_right_ul_li"><a href="https://wa.me/message/lingolove"><img src="img/wa.png" width="40vw"></a></li>
+				<li class="footer_overlay_right_ul_li"><a href="https://vk.com/lingolove"><img src="img/vk.png" width="40vw"></a></li>
+			</ul>
+		</div>
+	</div>
+</footer>
+
+</body>
+</html>
